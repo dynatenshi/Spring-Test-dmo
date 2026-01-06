@@ -27,6 +27,7 @@ public class DemoApplication implements CommandLineRunner {
 
 	@Override
 	public void run(String... args) throws Exception {
+		System.out.println("name: "+musicPlayer.getName());
 		playRock(3);
 		playClassical(3);
 	}
